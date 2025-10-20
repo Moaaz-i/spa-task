@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+}
+
+nav[class*="navbar"] {
+  background-color: #2c3e50;
+}
+
+footer {
+  background-color: #2c3e50;
+}
+
+.copyright {
+  background-color: #1a252f;
+}
+
+.home {
+  background-color: #1abc9c;
+  color: #fff;
+  min-height: calc(100vh - 112px);
+}
+
+.about {
+  background-color: #1abc9c;
+  min-height: calc(100vh - 112px);
+}
+
+.portfolio {
+  background-color: #fff;
+  min-height: calc(100vh - 112px);
+}
+
+.contact {
+  background-color: #fff;
+  min-height: calc(100vh - 112px);
+}
+
+.notfound {
+  background-color: #fff;
+  min-height: calc(100vh - 112px);
+}
+
+.line {
+  height: 4px;
+}
+
+.layer__ {
+  background-color: #1abc9ce6;
+  opacity: 0;
+  cursor: pointer;
+  transition: 0.6s opacity;
+}
+
+.card-custom:hover .layer__ {
+  opacity: 1;
+}
+
+.nav-link.active {
+  background-color: #1abc9c;
+  border-radius: 5px;
+}
